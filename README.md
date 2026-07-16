@@ -15,7 +15,7 @@ Jie&nbsp;Wei<sup>1</sup>,
 <sup>3</sup>Shenzhen Loop Area Institute
 <br>
 <br><br>
-<a href="#"><img src="https://img.shields.io/badge/Paper-coming_soon-deepgreen" alt="Paper"></a>
+<a href="#"><img src="[https://img.shields.io/badge/Paper-coming_soon-deepgreen](https://icml.cc/virtual/2026/poster/61698)" alt="Paper"></a>
 <a href="https://github.com/MingC715/EnsembleVLA" target="_blank"><img src="https://img.shields.io/badge/Code-GitHub-black" alt="GitHub"></a>
 <a href="https://huggingface.co/mingchens/EnsembleVLA" target="_blank"><img src="https://img.shields.io/badge/Checkpoints-HuggingFace-yellow" alt="Hugging Face"></a>
 
