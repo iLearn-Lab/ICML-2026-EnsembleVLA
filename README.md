@@ -214,6 +214,8 @@ task policy1 policy2 gpu ensemble_ckpt camera data_num seed test_num policy1_ckp
 For DP + pi0.5 evaluation, pass the released composition mode argument used by
 `eval_wlearn.sh` and set `policy2_use_pytorch=true`.
 
+**Note on Evaluation.** The three seeds reported in Table 1 refer to independent training seeds. For each training seed, the resulting checkpoint is evaluated over multiple runs, each consisting of 100 episodes per task. We first average the success rates across repeated evaluations of each checkpoint and then compute the mean and sample standard deviation across the three training seeds.
+
 ## 🗂️ Project Structure
 
 ```text
