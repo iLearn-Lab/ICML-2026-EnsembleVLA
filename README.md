@@ -50,6 +50,10 @@ executed in the simulator for stable task completion.
 <img src="docs/images/ensemblevla_overview.png" width="100%" alt="EnsembleVLA overview">
 </div>
 
+## 📢 Reproducibility Statement and Response to Concerns
+
+We take the concerns raised about our work seriously and welcome independent verification. **We stand by the authenticity and reproducibility of the experimental results reported in Table 1.** To support transparency and reproducibility, we have publicly released our evaluation code and [48 model weight files covering all eight tasks](https://huggingface.co/mingchens/EnsembleVLA/tree/main). We welcome researchers to independently evaluate our released models and encourage anyone who encounters discrepancies to contact us or open a GitHub issue. We are committed to investigating any concerns and responding transparently.
+
 ## ⚙️ Environment Setup
 
 This project should be installed on top of a working RoboTwin2 environment. Please
